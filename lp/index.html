@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dojô de Bolso | O exame de faixa de judô no seu celular</title>
+<meta name="description" content="Todas as técnicas do exame de faixa de judô, da azul à marrom, animadas, narradas e com simulado. A partir de R$ 17,90, pagamento único no Pix.">
+<meta name="theme-color" content="#101114">
+<meta property="og:title" content="Dojô de Bolso: o exame de faixa de judô no seu celular">
+<meta property="og:description" content="Cada golpe animado e narrado, o erro que reprova, modo banca e simulado da sua faixa.">
+<meta property="og:image" content="../assets/video/vsl.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/funil.css">
+<link rel="stylesheet" href="../assets/css/tema-2-funil.css">
+<link rel="stylesheet" href="../assets/css/lp.css">
+<link rel="icon" href="../assets/icon.svg">
+</head>
+<body class="lp">
+
+<header class="topo">
+  <div class="wrap topo-in">
+    <span class="logo"><svg viewBox="0 0 32 32" class="logo-ic" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1B1D22"/><rect x="4" y="14" width="24" height="5" rx="1" fill="#D0312D"/><rect x="13" y="11" width="6" height="11" rx="1" transform="rotate(45 16 16.5)" fill="#D0312D"/></svg>Dojô de Bolso</span>
+    <a class="topo-cta" href="#planos">Ver planos</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1. Topo com a VSL -->
+  <section class="lp-hero wrap">
+    <p class="passo">Exame de faixa de judô · da azul à marrom</p>
+    <h1>O exame de faixa inteiro, <span class="ouro">golpe por golpe</span>, no seu celular.</h1>
+    <p class="lp-sub">Assista os 2 minutos abaixo, com o som ligado.</p>
+
+    <div class="vsl" id="vsl">
+      <video id="vslVideo" src="../assets/video/vsl.mp4" poster="../assets/video/vsl.jpg" playsinline muted autoplay preload="auto"></video>
+      <button class="vsl-som" id="vslSom" aria-label="Ligar o som e assistir do começo">
+        <span class="vsl-som-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zm12.5 3a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4z" fill="currentColor"/><path d="M14 3.2v2.1a7 7 0 010 13.4v2.1a9 9 0 000-17.6z" fill="currentColor"/></svg></span>
+        <span><b>O vídeo já começou</b>Toque para ouvir com som</span>
+      </button>
+      <div class="vsl-barra" aria-hidden="true"><div id="vslProg"></div></div>
+    </div>
+
+    <a class="btn lp-btn" href="#planos" data-cta="hero">Quero o meu acesso</a>
+    <p class="lp-selos"><span>Pix · acesso na hora</span><span>Pagamento único</span><span>7 dias de garantia</span></p>
+  </section>
+
+  <!-- 2. Por dentro do app -->
+  <section class="lp-bloco" id="por-dentro">
+    <div class="wrap">
+      <p class="passo">Por dentro do app</p>
+      <h2>É isto que você abre no celular</h2>
+      <p class="muted">Telas reais do Dojô de Bolso. Arraste para o lado.</p>
+    </div>
+    <div class="telas" id="telas">
+      <figure class="tela-app"><div class="moldura"><img src="../assets/img/por-dentro/inicio.jpg" alt="Tela inicial com o progresso da faixa" loading="lazy"></div><figcaption><b>Seu progresso</b>O que já revisou e o que falta para a faixa.</figcaption></figure>
+      <figure class="tela-app"><div class="moldura"><img src="../assets/img/por-dentro/aulas.jpg" alt="Lista de aulas por faixa" loading="lazy"></div><figcaption><b>Aulas da sua faixa</b>Todas as técnicas do programa, em ordem.</figcaption></figure>
+      <figure class="tela-app"><div class="moldura"><img src="../assets/img/por-dentro/play-2500.jpg" alt="Aula do seoi-nage tocando, com as fases" loading="lazy"></div><figcaption><b>Golpe animado e narrado</b>Kuzushi, tsukuri e kake, com câmera lenta e modo canhoto.</figcaption></figure>
+      <figure class="tela-app"><div class="moldura"><img src="../assets/img/por-dentro/aula-seoi.jpg" alt="Explicação do golpe com o erro que reprova" loading="lazy"></div><figcaption><b>O erro que reprova</b>O que a banca procura em cada golpe.</figcaption></figure>
+      <figure class="tela-app"><div class="moldura"><img src="../assets/img/por-dentro/simulado.jpg" alt="Tela do simulado da faixa" loading="lazy"></div><figcaption><b>Simulado da faixa</b>Nome, tradução, fases, regras e etiqueta.</figcaption></figure>
+      <figure class="tela-app"><div class="moldura"><img src="../assets/img/por-dentro/sim-q.jpg" alt="Pergunta do simulado com gabarito" loading="lazy"></div><figcaption><b>Gabarito comentado</b>Cada resposta explica o porquê.</figcaption></figure>
+    </div>
+    <div class="telas-nav wrap"><button id="telasAnt" aria-label="Tela anterior">‹</button><div class="pontos" id="telasPontos"></div><button id="telasProx" aria-label="Próxima tela">›</button></div>
+  </section>
+
+  <!-- 3. O que vem -->
+  <section class="lp-bloco wrap">
+    <p class="passo">O que vem no app</p>
+    <h2>Tudo o que a banca cobra, num lugar só</h2>
+    <div class="recursos">
+      <article><span class="r-ic">▶</span><h3>70 aulas animadas</h3><p>Cada técnica do programa da faixa azul à marrom, em movimento, com as 3 fases marcadas.</p></article>
+      <article><span class="r-ic">🔊</span><h3>Narração em português</h3><p>O golpe explicado do jeito que o sensei fala no tatame, com legenda acompanhando.</p></article>
+      <article><span class="r-ic">⚠</span><h3>O erro que reprova</h3><p>O detalhe que a banca procura em cada golpe, para você não perder ponto.</p></article>
+      <article><span class="r-ic">🥋</span><h3>Modo banca</h3><p>O app sorteia e fala o nome do golpe, como no exame. Você mostra e depois confere.</p></article>
+      <article><span class="r-ic">✓</span><h3>Simulados com gabarito</h3><p>Nome, tradução, grupo, história, regras e etiqueta, com explicação em cada resposta.</p></article>
+      <article><span class="r-ic">📅</span><h3>Plano de 5 minutos por dia</h3><p>Até a data do exame, marcando o que já foi revisado e o que ainda falta.</p></article>
+    </div>
+  </section>
+
+  <!-- 4. Para quem é -->
+  <section class="lp-bloco wrap">
+    <p class="passo">Para quem é</p>
+    <h2>Feito para quem vai encarar a banca</h2>
+    <div class="quem">
+      <article><img src="../assets/img/avatar-judoca.jpg" alt="" loading="lazy"><div><h3>Pais de judocas</h3><p>Seu filho revisa em casa, 5 minutos por dia, e chega no exame sabendo nome, fases e etiqueta. Feito para crianças a partir de uns 7 anos estudarem junto com você.</p></div></article>
+      <article><img src="../assets/img/avatar-coach.jpg" alt="" loading="lazy"><div><h3>Alunos adultos</h3><p>Treina duas ou três vezes por semana e não tem tempo de decorar tudo? Revise no ônibus, no intervalo, antes de dormir.</p></div></article>
+      <article><img src="../assets/img/avatar-sensei.jpg" alt="" loading="lazy"><div><h3>Quem quer passar de primeira</h3><p>Sem branco na hora do nome em japonês. Você já viu cada golpe, ouviu a pronúncia e fez o simulado.</p></div></article>
+    </div>
+  </section>
+
+  <!-- 5. Planos -->
+  <section class="lp-bloco wrap" id="planos">
+    <p class="passo">Escolha o seu acesso</p>
+    <h2>Menos que uma aula particular</h2>
+    <p class="muted">Uma hora com professor custa de R$ 80 a R$ 150. Aqui é pagamento único, no Pix, e funciona no celular, no tablet e no computador.</p>
+
+    <div class="planos lp-planos">
+      <article class="cartao-plano destaque">
+        <p class="selo">Mais escolhido</p>
+        <h3>Completo</h3>
+        <p class="preco"><small>R$</small><span data-preco="completo"></span></p>
+        <p class="preco-mes">Pagamento único · todas as faixas</p>
+        <ul>
+          <li>Todas as faixas: azul, amarela, laranja, verde, roxa e marrom</li>
+          <li>70 aulas animadas e narradas</li>
+          <li>Simulados ilimitados de todas as faixas</li>
+          <li>Modo banca e glossário falado</li>
+          <li>Acesso sem prazo para acabar</li>
+        </ul>
+        <a class="btn" data-plano="completo" href="../oferta/?plano=completo">Quero o Completo</a>
+      </article>
+
+      <article class="cartao-plano">
+        <h3>Essencial</h3>
+        <p class="preco"><small>R$</small><span data-preco="essencial"></span></p>
+        <p class="preco-mes">Pagamento único · só a sua faixa</p>
+        <p class="faixa-tit">Qual faixa você vai tirar?</p>
+        <div class="faixas" id="faixas" role="radiogroup" aria-label="Faixa do exame"></div>
+        <ul>
+          <li>Aulas animadas e narradas da faixa <b data-faixa-nome>azul</b></li>
+          <li>Simulado dessa faixa com gabarito</li>
+          <li>Modo banca e glossário falado</li>
+        </ul>
+        <a class="btn ghost" data-plano="essencial" href="../oferta/?plano=essencial">Quero só a minha faixa</a>
+      </article>
+
+      <article class="cartao-plano anual">
+        <p class="selo">Tudo incluso</p>
+        <h3>Anual</h3>
+        <p class="preco"><small>R$</small><span data-preco="anual"></span><small class="por">/ano</small></p>
+        <p class="preco-mes">Dá R$ <span data-preco="anualMes"></span> por mês · Pix único</p>
+        <ul>
+          <li>Tudo do Completo, em todas as faixas</li>
+          <li>Kit do Exame e fichas para imprimir inclusos</li>
+          <li>Plano Família: até 3 judocas no mesmo acesso</li>
+          <li>Os módulos novos dos próximos 12 meses</li>
+        </ul>
+        <a class="btn dark" data-plano="anual" href="../oferta/?plano=anual">Quero o Anual</a>
+      </article>
+    </div>
+
+    <div class="garantia">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 10-7 18-16 22C15 40 8 32 8 22V10z" fill="#252932" stroke="#D5AD55" stroke-width="2.5"/><path d="M17 24l5 5 10-11" fill="none" stroke="#2E8B4E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <p><b><span data-garantia></span> dias de garantia.</b> Se não gostar, peça o reembolso dentro do prazo e recebe 100% de volta, sem perguntas.</p>
+    </div>
+  </section>
+
+  <!-- 6. Dúvidas -->
+  <section class="lp-bloco wrap faq">
+    <h2>Dúvidas</h2>
+    <details><summary>Como recebo o acesso?</summary><p>Logo depois do Pix chega um e-mail com o link do app e o seu login. Você abre no navegador e pode salvar na tela inicial do celular, como um aplicativo.</p></details>
+    <details><summary>Substitui o treino com o sensei?</summary><p>Não. O app é para revisar em casa o que você treina no tatame: nomes, fases do golpe, teoria e etiqueta. A execução continua sendo treinada com o seu professor.</p></details>
+    <details><summary>O exame da minha academia é diferente. Ainda serve?</summary><p>O conteúdo segue o Gokyo do Kodokan, organizado por faixa no formato usado pela CBJ. Algumas federações e academias pedem algo a mais. Confirme com o seu sensei e use o app para o que for cobrado.</p></details>
+    <details><summary>Serve para criança?</summary><p>Sim. As animações e a narração foram pensadas para crianças a partir de uns 7 anos estudarem junto com os pais.</p></details>
+    <details><summary>Preciso saber japonês?</summary><p>Não. Cada nome vem com a tradução e a pronúncia falada.</p></details>
+    <details><summary>Tem mensalidade?</summary><p>Não. O Essencial e o Completo são pagamento único. O Anual também é um Pix só, sem renovação automática.</p></details>
+  </section>
+
+  <section class="lp-bloco wrap lp-fim">
+    <h2>O seu próximo exame começa hoje.</h2>
+    <a class="btn lp-btn" href="#planos" data-cta="fim">Escolher o meu acesso</a>
+  </section>
+</main>
+
+<!-- Botão fixo no celular, aparece depois do vídeo -->
+<div class="lp-fixo" id="lpFixo" aria-hidden="true">
+  <span>A partir de <b>R$ <span data-preco="essencial"></span></b></span>
+  <a class="btn" href="#planos" data-cta="fixo">Quero o meu acesso</a>
+</div>
+
+<footer class="rodape wrap">
+  <p>Dojô de Bolso é um material de estudo independente. Não tem vínculo com a CBJ, a IJF ou o Kodokan. Os resultados dependem do treino de cada judoca.</p>
+  <p><a href="../app/">Área do aluno</a></p>
+</footer>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/lp.js"></script>
+</body>
+</html>
