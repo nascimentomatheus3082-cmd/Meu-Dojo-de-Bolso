@@ -66,6 +66,32 @@
       @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
       @media (prefers-reduced-motion: reduce){.topbar .dot{animation:none} html{scroll-behavior:auto}}
 
+      /* ---------- faixa de urgência (marquee) ---------- */
+      .urgency{
+        background:linear-gradient(90deg,#000,#171204 50%,#000);
+        border-bottom:1px solid rgba(227,185,78,.45);
+        height:38px;overflow:hidden;position:relative;
+        display:flex;align-items:center;
+      }
+      .urgency-track{
+        display:flex;flex:none;width:max-content;white-space:nowrap;
+        animation:urgency-scroll 28s linear infinite;will-change:transform;
+      }
+      .urgency:hover .urgency-track{animation-play-state:paused}
+      .urgency-track span{
+        font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;
+        letter-spacing:.1em;font-size:16px;font-weight:700;color:var(--gold);
+        padding-right:.6em;
+      }
+      .urgency-track b{color:#fff;font-weight:700}
+      @keyframes urgency-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+      @media (prefers-reduced-motion: reduce){
+        .urgency{justify-content:center}
+        .urgency-track{animation:none;transform:none;width:auto}
+        .urgency-track span[aria-hidden="true"]{display:none}
+        .urgency-track span{white-space:normal;text-align:center;padding:0 12px}
+      }
+
       /* ---------- hero ---------- */
       .hero{padding:52px 0 8px;text-align:center}
       .pill{
@@ -330,7 +356,12 @@ src="https://www.facebook.com/tr?id=1685183036344661&ev=PageView&noscript=1"
 </head>
   <body>
 
-    <div class="topbar">Acesso completo · Todas as faixas liberadas · Pagamento único</div>
+    <div class="urgency" role="note" aria-label="Oferta limitada por tempo limitado: de R$ 250 por R$ 49,90, pagamento único no Pix">
+      <div class="urgency-track">
+        <span>Oferta limitada por tempo limitado &middot; De R$ 250 por <b>R$ 49,90</b> &middot; Pagamento único no Pix &middot; Oferta limitada por tempo limitado &middot; De R$ 250 por <b>R$ 49,90</b> &middot; Pagamento único no Pix &middot; Oferta limitada por tempo limitado &middot; De R$ 250 por <b>R$ 49,90</b> &middot; Pagamento único no Pix &middot; Oferta limitada por tempo limitado &middot; De R$ 250 por <b>R$ 49,90</b> &middot; Pagamento único no Pix &middot; </span>
+        <span aria-hidden="true">Oferta limitada por tempo limitado &middot; De R$ 250 por <b>R$ 49,90</b> &middot; Pagamento único no Pix &middot; Oferta limitada por tempo limitado &middot; De R$ 250 por <b>R$ 49,90</b> &middot; Pagamento único no Pix &middot; Oferta limitada por tempo limitado &middot; De R$ 250 por <b>R$ 49,90</b> &middot; Pagamento único no Pix &middot; Oferta limitada por tempo limitado &middot; De R$ 250 por <b>R$ 49,90</b> &middot; Pagamento único no Pix &middot; </span>
+      </div>
+    </div>
 
     <!-- HERO -->
     <header class="hero wrap">
