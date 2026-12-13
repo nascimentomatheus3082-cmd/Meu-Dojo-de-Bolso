@@ -4,4 +4,6 @@
 /essencial         /oferta/?plano=essencial               302
 /completo          /oferta/?plano=completo                302
 /anual             /oferta/?plano=anual                   302
-/teste             /                                      302
+/teste             /lp/                                   302
+# A entrada do site é a página de venda com a VSL (o quiz saiu em 13/12/2026).
+/                  /lp/                                   302
