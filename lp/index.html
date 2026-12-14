@@ -374,22 +374,12 @@ src="https://www.facebook.com/tr?id=1685183036344661&ev=PageView&noscript=1"
       <!-- VSL -->
       <div class="vsl" id="vsl" role="button" tabindex="0" aria-label="Assistir à apresentação do Dojo de Bolso">
         <video class="poster" id="vslVideo" src="vsl-dojo-motion.mp4" poster="vsl-poster.jpg" autoplay muted playsinline preload="auto"></video>
-        <div class="shade"></div>
-        <div class="vsl-top">
-          <div class="brand"><b>Dojo de Bolso</b><span>Apresentação · 2 min 39 seg</span></div>
-          <span class="rec">VSL</span>
-        </div>
         <button class="listen" id="listenBtn" type="button">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
           Toque para ouvir
         </button>
         <div class="pause-hint" aria-hidden="true">
           <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-        </div>
-        <div class="vsl-bottom">
-          <div class="vsl-title">Passe <em>de primeira</em> no exame de faixa</div>
-          <div class="track"><div class="bar" id="vslBar"></div></div>
-          <div class="time"><span id="vslNow">00:00</span><span id="vslTotal">02:39</span></div>
         </div>
       </div>
 
@@ -695,12 +685,12 @@ src="https://www.facebook.com/tr?id=1685183036344661&ev=PageView&noscript=1"
       function fmt(s){ s = Math.max(0, Math.floor(s)); var m = Math.floor(s/60), r = s%60; return (m<10?'0':'')+m+':'+(r<10?'0':'')+r; }
       function renderProgress(){
         if (video.duration){
-          bar.style.width = (video.currentTime/video.duration*100)+'%';
-          now.textContent = fmt(video.currentTime);
+          if (bar) bar.style.width = (video.currentTime/video.duration*100)+'%';
+          if (now) now.textContent = fmt(video.currentTime);
         }
       }
       video.addEventListener('loadedmetadata', function(){
-        totalEl.textContent = fmt(video.duration);
+        if (totalEl) totalEl.textContent = fmt(video.duration);
         renderProgress();
       });
       video.addEventListener('timeupdate', renderProgress);
@@ -708,8 +698,8 @@ src="https://www.facebook.com/tr?id=1685183036344661&ev=PageView&noscript=1"
       video.addEventListener('pause', function(){ if (!video.muted) vsl.classList.add('paused'); });
       video.addEventListener('ended', function(){
         vsl.classList.remove('playing'); vsl.classList.remove('paused');
-        bar.style.width = '100%';
-        now.textContent = fmt(video.duration || 159);
+        if (bar) bar.style.width = '100%';
+        if (now) now.textContent = fmt(video.duration || 159);
       });
       function toggle(){
         if (video.muted){
