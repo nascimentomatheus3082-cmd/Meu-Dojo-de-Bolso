@@ -335,7 +335,7 @@
         .sticky .cta{font-size:16px;padding:12px 14px}
       }
     </style>
-  <!-- Meta Pixel Code -->
+  <!-- Meta Pixel Code: "Pixel Dojô de Bolso - Oferta 49,90" (conta OFERTAS-BRL), separado do Pixel antigo das ofertas de R$ 17,90/27,90 -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -345,12 +345,12 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1685183036344661');
+fbq('init', '2932047247167789');
 fbq('track', 'PageView');
-fbq('track', 'ViewContent', {content_name: 'landing_vsl'});
+fbq('track', 'ViewContent', {content_name: 'landing_vsl', value: 49.90, currency: 'BRL'});
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1685183036344661&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=2932047247167789&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 </head>
@@ -717,6 +717,30 @@ src="https://www.facebook.com/tr?id=1685183036344661&ev=PageView&noscript=1"
       }
       vsl.addEventListener('click', toggle);
       vsl.addEventListener('keydown', function(e){ if (e.key==='Enter' || e.key===' '){ e.preventDefault(); toggle(); } });
+    </script>
+    <script>
+      /* ---------- Pixel: clique no botão de compra e quanto da VSL foi visto ---------- */
+      (function(){
+        var PRECO = 49.90;
+        function px(){ try { window.fbq && fbq.apply(null, arguments); } catch(e){} }
+        /* Repassa UTMs e fbclid do anúncio para o checkout da Cakto (assim a venda mostra qual criativo trouxe) */
+        var q = new URLSearchParams(location.search);
+        document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(a){
+          try {
+            var u = new URL(a.href);
+            ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','src','sck'].forEach(function(k){ if (q.get(k)) u.searchParams.set(k, q.get(k)); });
+            a.href = u.toString();
+          } catch(e){}
+          a.addEventListener('click', function(){ px('track', 'InitiateCheckout', {content_name: 'dojo_49_90', value: PRECO, currency: 'BRL'}); });
+        });
+        var v = document.getElementById('vslVideo'), marcos = {};
+        if (v) v.addEventListener('timeupdate', function(){
+          if (v.muted || !v.duration) return;
+          [25, 50, 75, 95].forEach(function(m){
+            if (!marcos[m] && v.currentTime / v.duration * 100 >= m){ marcos[m] = 1; px('trackCustom', 'VSL' + m, {}); }
+          });
+        });
+      })();
     </script>
   </body>
 </html>
